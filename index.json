@@ -4,7 +4,7 @@
   "iso": "TF",
   "name": "French Southern Territories"
  },
- "at": "2026-12-09T21:19:39Z",
+ "at": "2026-12-22T04:05:00Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
@@ -13,12 +13,12 @@
   {
    "file": "places/part-0001.json",
    "count": 38,
-   "bytes": 2885,
+   "bytes": 2910,
    "south": -22.3479,
    "north": -11.5146
   }
  ],
- "bytes": 2885,
+ "bytes": 2910,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
@@ -29,15 +29,16 @@
    {
     "file": "cities/part-0001.json",
     "count": 2,
-    "bytes": 377,
+    "bytes": 402,
     "south": -22.3979,
     "north": -15.8877
    }
   ],
-  "bytes": 377
+  "bytes": 402
  },
  "repository": "civic-perks-osm-tf",
  "repositoryOf": 1,
  "repositoryIndex": 1,
+ "transport": null,
  "cells": 20
 }
